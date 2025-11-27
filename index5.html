@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic To-Do List</title>
+    <style>
+        /* Optional basic styling to match requirements */
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        button {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>L2-Dynamic To-Do List</h1>
+
+    <div>
+        <!-- 1. An input field for tasks -->
+        <input type="text" id="taskInput" placeholder="Enter a new task">
+        <!-- 2. A button labeled "Add Task" -->
+        <button id="addTaskButton">Add Task</button>
+    </div>
+
+    <!-- 3. A ul where tasks will be listed -->
+    <ul id="taskList">
+        <!-- Tasks will be dynamically added here by JavaScript -->
+    </ul>
+
+    <!-- Link the JavaScript file -->
+    <script src="d5.js"></script>
+</body>
+</html>
